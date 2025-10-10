@@ -1,5 +1,5 @@
 import mongoose from 'mongoose';
-import User from './user';
+// import User from './user';
 
 const navigationRequestSchema = new mongoose.Schema({
     UserId: { type: mongoose.Schema.Types.ObjectId, ref: 'User', required: true },
